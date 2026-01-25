@@ -1,8 +1,11 @@
 import React from 'react'
-
+import SectionComp from './SectionComp'
+import ProductComp from './ProductComp'
+import FooterComp from './FooterComp'
 export default function HeaderComp() {
   return (
     <div>
+
       <header className=' h-150  w-full'>
         <img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&fit=crop&q=80&w=2070" 
           className='w-full h-full object-cover'/>
@@ -12,6 +15,9 @@ export default function HeaderComp() {
             <button class="bg-white text-black px-8 py-3 font-semibold hover:bg-gray-200 transition">View More</button>
         </div>
     </header>
+    <ProductComp/>
+    <SectionComp/>
+    <FooterComp/>
     </div>
   )
 }

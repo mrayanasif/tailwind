@@ -1,9 +1,10 @@
 import React from 'react'
- 
+ import FooterComp from './FooterComp'
 export default function ContactComp() {
   return (
     <div>
-        <section id='contact'>
+     
+       <section id='contact'>
             <div className="min-h-screen bg-gray-50 flex flex-col items-center justify-center px-6 py-12">
       <div className="max-w-4xl w-full bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
         
@@ -68,6 +69,8 @@ export default function ContactComp() {
       </div>
     </div>
         </section>
+            <FooterComp/>
     </div>
+
   )
 }
